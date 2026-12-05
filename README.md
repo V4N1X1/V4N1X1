@@ -1,4 +1,6 @@
-<h1 align="left">Salih Onur Durmuş</h1>
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=FF1A1A&vCenter=true&width=500&lines=Salih+Onur+Durmu%C5%9F" alt="Salih Onur Durmuş" />
+</p>
 
 <table>
   <tr>
