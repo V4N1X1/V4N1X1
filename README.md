@@ -19,7 +19,9 @@
       </p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="BURAYA_GIF_LINKI_GELECEK" alt="Developer GIF" width="100%" />
+      <img src="DEVELOPMENT_GIF_LINKI" alt="Game Dev GIF" width="90%" />
+      <br /><br />
+      <img src="IKINCI_GIF_LINKI" alt="Fun GIF" width="90%" />
     </td>
   </tr>
 </table>
