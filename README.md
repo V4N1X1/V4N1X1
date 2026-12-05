@@ -5,23 +5,27 @@
 <table>
   <tr>
     <td width="60%" valign="top">
+      <h3>Hi, I'm Salih Onur Durmuş 👋</h3>
       <p>
-        Hi, I'm <strong>Salih Onur Durmuş</strong>, a Computer Engineering preparatory student at <strong>Marmara University</strong>. I have been focused on game development for about 1.5 years, and recently I started advancing my algorithmic problem-solving skills using C++.
+        I'm a Computer Engineering preparatory student at <strong>Marmara University</strong>. I have been focused on game development for about 1.5 years, and recently I started advancing my algorithmic problem-solving skills using <strong>C++</strong>.
       </p>
       <p>
-        Rather than relying on ready-made templates, I prefer understanding how systems work under the hood and building core mechanics from scratch. Currently, I am developing 3D multiplayer game systems using Unity and Blender while preparing for competitive programming challenges.
+        Rather than relying on ready-made templates, I prefer understanding how systems work under the hood and building core mechanics from scratch. Currently, I am developing 3D multiplayer game systems using <strong>Unity</strong> and <strong>Blender</strong> while preparing for competitive programming challenges.
       </p>
-      <p>
-        My goal is to continuously improve my engineering foundation, build solid projects, and grow a professional network within the software industry.
-      </p>
+      <h4>🚀 Current Focus</h4>
+      <ul>
+        <li><strong>Game Development:</strong> Building networked mechanics, custom movement, and modular inventory systems in Unity.</li>
+        <li><strong>Algorithms:</strong> Practicing data structures and algorithmic thinking in C++.</li>
+        <li><strong>3D & Design:</strong> Modeling and texturing game assets with Blender and ArmorPaint.</li>
+      </ul>
       <p>
         🔗 <a href="https://www.linkedin.com/in/salihonurdurmus" target="_blank">Connect on LinkedIn</a>
       </p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="./Nft%20Coding%20GIF%20by%20Ease%20Design.gif" alt="Coding GIF" width="90%" />
+      <img src="./Nft%20Coding%20GIF%20by%20Ease%20Design.gif" alt="Coding GIF" width="75%" />
       <br /><br />
-      <img src="./Cat%20GIF.gif" alt="Cat GIF" width="90%" />
+      <img src="./Cat%20GIF.gif" alt="Cat GIF" width="75%" />
     </td>
   </tr>
 </table>
