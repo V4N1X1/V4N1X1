@@ -19,9 +19,9 @@
       </p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="DEVELOPMENT_GIF_LINKI" alt="Game Dev GIF" width="90%" />
+      <img src="[https://raw.githubusercontent.com/V4N1X1/V4N1X1/main/Cat GIF.gif]" alt="Game Dev GIF" width="90%" />
       <br /><br />
-      <img src="IKINCI_GIF_LINKI" alt="Fun GIF" width="90%" />
+      <img src="[https://raw.githubusercontent.com/V4N1X1/V4N1X1/main/Nft Coding GIF by Ease Design.gif]" alt="Fun GIF" width="90%" />
     </td>
   </tr>
 </table>
