@@ -1,5 +1,4 @@
 <h1 align="left">Salih Onur Durmuş</h1>
-<p align="left"><em>Computer Engineering Student • Game Developer & 3D Modeler</em></p>
 
 <table>
   <tr>
